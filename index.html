@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redeye Photography — Visuals, Cinema & Droneography</title>
+  <!-- Open Graph & Social Share Meta Tags -->
+  <meta name="description" content="Redeye Photography by Tharusha Hishan (REDEYE Droneography) — Weddings, 4K Commercial Videos, Aerial Drone Cinematography & Milky Way photography across Kalutara, Galle & Colombo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Redeye Photography — Tharusha Hishan | REDEYE Droneography" />
+  <meta property="og:description" content="Explore our photography, 4K commercial videos, aerial drone shots & Milky Way portfolio, or book a shoot directly on WhatsApp." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Noto Sans Sinhala', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#09090b',
+            charcoal: '#111114',
+            surface: '#18181d',
+            ambereye: '#d4a853',
+            crimsoneye: '#ef4444',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Subtle film-grain & editorial depth helpers */
+    .glass-nav {
+      background: rgba(9, 9, 11, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .portfolio-card img {
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .portfolio-card:hover img {
+      transform: scale(1.06);
+    }
+    .eye-pulse {
+      box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55);
+      animation: eyePulse 2.4s infinite;
+    }
+    @keyframes eyePulse {
+      0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55); }
+      70% { box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-zinc-100 font-sans antialiased selection:bg-[#d4a853]/30 selection:text-[#f3d48c] overflow-x-hidden">
+
+  <!-- Sticky Navigation -->
+  <header class="fixed top-0 inset-x-0 z-40 glass-nav border-b border-zinc-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-2.5 group min-w-0">
+        <span class="w-3.5 h-3.5 rounded-full bg-red-500 eye-pulse shrink-0"></span>
+        <div class="truncate">
+          <span class="font-bold tracking-tight text-white text-base sm:text-lg">REDEYE</span>
+          <span class="hidden sm:inline text-xs uppercase tracking-[0.2em] text-[#d4a853] ml-1.5 font-medium">Photography</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-300">
+        <a href="#portfolio" class="hover:text-white transition" data-i18n="nav_portfolio">Portfolio</a>
+        <a href="#services" class="hover:text-white transition" data-i18n="nav_services">Services</a>
+        <a href="#about" class="hover:text-white transition" data-i18n="nav_about">Gear & Cred</a>
+        <a href="#booking" class="hover:text-white transition" data-i18n="nav_booking">Book a Shoot</a>
+      </nav>
+
+      <!-- Share, Studio Edit, Language Toggle & Quick CTA -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <button
+          id="openShareBtn"
+          type="button"
+          class="px-3 py-1.5 rounded-full text-xs font-semibold border border-[#d4a853]/60 bg-[#d4a853]/15 hover:bg-[#d4a853] hover:text-zinc-950 text-[#f3d48c] transition cursor-pointer"
+          data-i18n="btn_share"
+        >
+          Share
+        </button>
+        <button
+          id="openStudioBtn"
+          type="button"
+          class="hidden sm:inline-flex items-center px-3 py-1.5 rounded-full text-xs font-semibold border border-zinc-700 bg-surface hover:border-[#d4a853]/70 text-zinc-200 transition cursor-pointer"
+          data-i18n="btn_edit_studio"
+        >
+          Edit Works
+        </button>
+        <button
+          id="langToggle"
+          type="button"
+          class="px-3 py-1.5 rounded-full text-xs font-semibold border border-zinc-700 bg-surface hover:border-[#d4a853]/70 text-zinc-200 transition cursor-pointer"
+          aria-label="Toggle Sinhala and English"
+        >
+          EN / සිංහල
+        </button>
+        <a
+          href="#booking"
+          class="hidden lg:inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold bg-[#d4a853] hover:bg-[#e1b968] text-zinc-950 transition"
+          data-i18n="nav_cta"
+        >
+          Book Shoot
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Hero Section -->
+    <section class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 sm:px-6 lg:px-8 border-b border-zinc-900 overflow-hidden">
+      <!-- Ambient Gradient Glows -->
+      <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[42rem] h-[22rem] bg-[#d4a853]/12 blur-[120px] rounded-full"></div>
+      <div class="pointer-events-none absolute top-40 right-0 w-72 h-72 bg-red-600/10 blur-[110px] rounded-full"></div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-zinc-800 text-xs text-zinc-300">
+              <span class="w-2 h-2 rounded-full bg-[#d4a853]"></span>
+              <span data-i18n="hero_badge">Kalutara, Galle & Colombo • Sri Lanka • Tharusha Hishan</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight leading-[1.06] text-white">
+              <span data-i18n="hero_title_1">Capture Every Frame with</span>
+              <span class="block bg-gradient-to-r from-[#f3d48c] via-[#d4a853] to-red-500 bg-clip-text text-transparent" data-i18n="hero_title_2">Redeye Precision.</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-zinc-400 max-w-2xl leading-relaxed" data-i18n="hero_subtitle">
+              Photography, 4K commercial brand videos, REDEYE Droneography aerial cinematography, and Milky Way nightscapes crafted for clients across Sri Lanka.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a
+                href="#portfolio"
+                class="px-6 py-3.5 rounded-xl bg-white text-zinc-950 font-semibold text-sm hover:bg-zinc-200 transition inline-flex items-center gap-2"
+              >
+                <span data-i18n="cta_portfolio">View Portfolio</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a
+                href="#booking"
+                class="px-6 py-3.5 rounded-xl bg-[#d4a853] hover:bg-[#e1b968] text-zinc-950 font-semibold text-sm transition inline-flex items-center gap-2"
+              >
+                <span data-i18n="cta_book">Book a Shoot</span>
+              </a>
+              <button
+                id="heroShareBtn"
+                type="button"
+                class="px-5 py-3.5 rounded-xl bg-surface hover:bg-zinc-800 border border-[#d4a853]/50 text-[#f3d48c] font-semibold text-sm transition inline-flex items-center gap-2 cursor-pointer"
+                data-i18n="hero_share_cta"
+              >
+                <span>Share Card</span>
+              </button>
+            </div>
+
+            <!-- Quick Client Share Bar -->
+            <div class="pt-3 flex flex-wrap items-center gap-2 text-xs">
+              <span class="text-zinc-500 mr-1" data-i18n="quick_share_lbl">Send to client:</span>
+              <button id="quickCopyLink" type="button" class="px-3 py-1.5 rounded-lg bg-surface hover:bg-zinc-800 border border-zinc-800 text-zinc-200 transition cursor-pointer">Copy Link</button>
+              <a id="quickWaShare" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 transition">WhatsApp</a>
+              <a id="quickFbShare" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/40 text-sky-300 transition">Facebook</a>
+              <button id="quickStudioMobile" type="button" class="sm:hidden px-3 py-1.5 rounded-lg bg-[#d4a853]/15 border border-[#d4a853]/40 text-[#f3d48c] transition cursor-pointer">Edit Works</button>
+              <span id="quickToast" class="text-emerald-400 font-medium hidden"></span>
+            </div>
+          </div>
+
+          <!-- Hero Feature Showcase Card -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-2xl overflow-hidden border border-zinc-800 bg-charcoal shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80"
+                onerror="this.src='https://placehold.co/900x700/18181d/d4a853?text=Redeye+Photography'"
+                alt="Redeye Photography cinema camera setup"
+                class="w-full h-72 sm:h-96 object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-transparent"></div>
+              <div class="absolute bottom-4 inset-x-4 flex items-end justify-between gap-3">
+                <div>
+                  <p class="text-[11px] uppercase tracking-widest text-[#d4a853] font-semibold">REDEYE DRONEOGRAPHY</p>
+                  <p class="text-sm sm:text-base font-semibold text-white" data-i18n="hero_card_caption">Cinema, Aerial & Commercial Production</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg bg-zinc-950/85 border border-zinc-700 text-[11px] text-zinc-200 font-mono">4K • RAW</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Credibility & Gear Strip -->
+    <section id="about" class="border-b border-zinc-900 bg-charcoal/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 sm:grid-cols-3 gap-5">
+        <div class="rounded-2xl bg-surface/80 border border-zinc-800/80 p-5 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#d4a853]/15 text-[#d4a853] flex items-center justify-center font-bold shrink-0">📍</div>
+          <div>
+            <h2 class="font-semibold text-white text-sm" data-i18n="cred_loc_title">Kalutara, Galle & Colombo</h2>
+            <p class="text-xs text-zinc-400 mt-1" data-i18n="cred_loc_desc">Southern & Western Province shoots, coastal resorts, weddings, and on-location brand productions.</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-surface/80 border border-zinc-800/80 p-5 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-red-500/15 text-red-400 flex items-center justify-center font-bold shrink-0">👁️</div>
+          <div>
+            <h2 class="font-semibold text-white text-sm" data-i18n="cred_guide_title">Level 8 Local Guide • 2M+ Views</h2>
+            <p class="text-xs text-zinc-400 mt-1" data-i18n="cred_guide_desc">Proven visual reach across Google Maps, hospitality showcases, and local destination storytelling.</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-surface/80 border border-zinc-800/80 p-5 flex items-start gap-4">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center font-bold shrink-0">🎥</div>
+          <div>
+            <h2 class="font-semibold text-white text-sm" data-i18n="cred_gear_title">Media Accreditation & Pro Rig</h2>
+            <p class="text-xs text-zinc-400 mt-1" data-i18n="cred_gear_desc">Canon XA60 camcorder, Nikon D5600 DSLR, stabilized gimbals, and aerial drone cinematography.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Filterable Portfolio Section -->
+    <section id="portfolio" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs uppercase tracking-[0.22em] text-[#d4a853] font-semibold mb-2" data-i18n="port_kicker">Selected Works</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white" data-i18n="port_title">Portfolio & Visual Archive</h2>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div id="filterBar" class="flex flex-wrap gap-2" role="tablist" aria-label="Portfolio categories">
+          <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-[#d4a853] text-zinc-950 transition cursor-pointer" data-i18n="cat_all">All</button>
+          <button data-filter="weddings" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-surface text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition cursor-pointer" data-i18n="cat_weddings">Weddings & Events</button>
+          <button data-filter="drone" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-surface text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition cursor-pointer" data-i18n="cat_drone">Aerial Drone</button>
+          <button data-filter="commercial" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-surface text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition cursor-pointer" data-i18n="cat_commercial">Commercial & Brand Videos</button>
+          <button data-filter="milkyway" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-surface text-zinc-300 border border-zinc-800 hover:border-zinc-600 transition cursor-pointer" data-i18n="cat_milkyway">Portraits & Milky Way</button>
+        </div>
+      </div>
+
+      <!-- Portfolio Grid (populated by JS from localStorage-backed state) -->
+      <div id="portfolioGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- 3. Services & Packages Section (localStorage-backed) -->
+    <section id="services" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 border-t border-zinc-900 bg-charcoal/40">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+          <div class="max-w-2xl">
+            <p class="text-xs uppercase tracking-[0.22em] text-[#d4a853] font-semibold mb-2" data-i18n="srv_kicker">Services & Packages</p>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white" data-i18n="srv_title">Production Tailored to Your Story</h2>
+            <p class="text-zinc-400 mt-3 text-sm sm:text-base" data-i18n="srv_desc">Flexible deliverables for couples, hospitality brands, event organizers, and digital creators across Sri Lanka.</p>
+          </div>
+          <button
+            id="managePackagesBtn"
+            type="button"
+            class="px-4 py-2.5 rounded-xl bg-surface hover:bg-zinc-800 border border-[#d4a853]/50 text-[#f3d48c] text-xs font-semibold transition cursor-pointer shrink-0"
+            data-i18n="btn_manage_pkg"
+          >
+            Customize Packages
+          </button>
+        </div>
+
+        <div id="packagesGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 5. Booking & WhatsApp Summary Generator Section -->
+    <section id="booking" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 space-y-5">
+          <p class="text-xs uppercase tracking-[0.22em] text-[#d4a853] font-semibold" data-i18n="book_kicker">Bookings & Inquiries</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white" data-i18n="book_title">Client Booking Summary</h2>
+          <p class="text-zinc-400 text-sm sm:text-base leading-relaxed" data-i18n="book_desc">
+            Fill in the event details to build a clean WhatsApp booking summary ready to send directly to Redeye Photography or back to your client.
+          </p>
+
+          <div class="flex flex-col sm:flex-row lg:flex-col gap-3 pt-2">
+            <a
+              id="directWhatsappLink"
+              href="https://wa.me/94723344343?text=Hello%20Redeye%20Photography%2C%20I%20would%20like%20to%20book%20a%20shoot."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-5 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-semibold text-sm flex items-center justify-between transition"
+            >
+              <span data-i18n="whatsapp_cta">Send Summary on WhatsApp</span>
+              <span>↗</span>
+            </a>
+            <div class="rounded-xl bg-surface border border-zinc-800 p-4 text-xs text-zinc-300 space-y-1">
+              <p><span class="text-zinc-500">Producer:</span> Tharusha Hishan</p>
+              <p><span class="text-zinc-500">Base:</span> Kalutara, Galle & Colombo</p>
+              <p><span class="text-zinc-500">WhatsApp Number:</span> <span id="displayWaNumber">0723344343 (+94 72 334 4343)</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="bookingForm" class="rounded-2xl bg-surface border border-zinc-800 p-6 sm:p-8 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="clientName" class="block text-xs font-medium text-zinc-300 mb-1.5" data-i18n="lbl_name">Client / Your Name</label>
+                <input id="clientName" name="clientName" type="text" required placeholder="Kasun Perera" class="w-full rounded-xl bg-obsidian border border-zinc-700 px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-[#d4a853]" />
+              </div>
+              <div>
+                <label for="clientPhone" class="block text-xs font-medium text-zinc-300 mb-1.5" data-i18n="lbl_phone">Phone / WhatsApp</label>
+                <input id="clientPhone" name="clientPhone" type="tel" required placeholder="+94 77 123 4567" class="w-full rounded-xl bg-obsidian border border-zinc-700 px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-[#d4a853]" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div>
+                <label for="shootDate" class="block text-xs font-medium text-zinc-300 mb-1.5" data-i18n="lbl_date">Event Date</label>
+                <input id="shootDate" name="shootDate" type="date" required class="w-full rounded-xl bg-obsidian border border-zinc-700 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#d4a853]" />
+              </div>
+              <div>
+                <label for="shootType" class="block text-xs font-medium text-zinc-300 mb-1.5" data-i18n="lbl_type">Package / Shoot Type</label>
+                <select id="shootType" name="shootType" class="w-full rounded-xl bg-obsidian border border-zinc-700 px-4 py-3 text-sm text-white focus:outline-none focus:border-[#d4a853]"></select>
+              </div>
+              <div>
+                <label for="shootLocation" class="block text-xs font-medium text-zinc-300 mb-1.5" data-i18n="lbl_loc">Location</label>
+                <input id="shootLocation" name="shootLocation" type="text" required placeholder="Kalutara / Galle / Colombo" class="w-full rounded-xl bg-obsidian border border-zinc-700 px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-[#d4a853]" />
+              </div>
+            </div>
+
+            <div>
+              <label for="shootNotes" class="block text-xs font-medium text-zinc-300 mb-1.5" data-i18n="lbl_notes">Creative Brief / Notes</label>
+              <textarea id="shootNotes" name="shootNotes" rows="2" placeholder="Ceremony timings, commercial deliverables, or drone shots..." class="w-full rounded-xl bg-obsidian border border-zinc-700 px-4 py-3 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-[#d4a853]"></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full py-3.5 rounded-xl bg-[#d4a853] hover:bg-[#e1b968] text-zinc-950 font-bold text-sm transition cursor-pointer"
+              data-i18n="btn_submit"
+            >
+              Generate WhatsApp Booking Summary
+            </button>
+
+            <!-- Ready-to-Send Summary Box -->
+            <div id="bookingSummaryBox" class="hidden rounded-xl bg-obsidian border border-[#d4a853]/40 p-4 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span id="bookingRefLabel" class="text-xs font-mono text-[#d4a853] font-semibold"></span>
+                <div class="flex items-center gap-2">
+                  <button id="copySummaryBtn" type="button" class="px-3 py-1 rounded-lg bg-surface hover:bg-zinc-800 border border-zinc-700 text-xs text-white cursor-pointer">Copy Text</button>
+                  <a id="sendSummaryWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-zinc-950 text-xs font-semibold">Open WhatsApp</a>
+                </div>
+              </div>
+              <pre id="summaryText" class="whitespace-pre-wrap text-xs text-zinc-200 font-sans leading-relaxed bg-surface/70 rounded-lg p-3 border border-zinc-800"></pre>
+              <p id="summaryFeedback" class="text-xs text-emerald-400 hidden"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-900 py-8 px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+      <p>© <span id="year"></span> Redeye Photography • REDEYE Droneography. All rights reserved.</p>
+      <p>Canon XA60 • Nikon D5600 • Aerial Cinema • Kalutara, Galle & Colombo</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div
+    id="lightboxModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+  >
+    <div class="relative w-full max-w-4xl rounded-2xl bg-charcoal border border-zinc-700 overflow-hidden shadow-2xl">
+      <button
+        id="closeLightbox"
+        type="button"
+        class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-zinc-950/85 hover:bg-zinc-800 text-white flex items-center justify-center border border-zinc-700 cursor-pointer"
+        aria-label="Close lightbox"
+      >
+        ✕
+      </button>
+      <img
+        id="lightboxImg"
+        src=""
+        alt=""
+        class="w-full max-h-[62vh] object-cover bg-black"
+      />
+      <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <span id="lightboxCat" class="text-[11px] uppercase tracking-widest text-[#d4a853] font-semibold"></span>
+          <h3 id="lightboxTitle" class="text-xl font-bold text-white mt-0.5"></h3>
+          <p id="lightboxDesc" class="text-sm text-zinc-400 mt-1"></p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <a
+            id="lightboxVideoLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden px-4 py-2.5 rounded-xl bg-[#d4a853] hover:bg-[#e1b968] text-zinc-950 text-xs font-bold transition"
+          >
+            Watch Video ↗
+          </a>
+          <div class="rounded-xl bg-surface border border-zinc-800 px-4 py-2.5 text-xs">
+            <p class="text-zinc-500 uppercase tracking-wider text-[10px]">Gear & Specs</p>
+            <p id="lightboxGear" class="text-zinc-200 font-mono mt-0.5"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Share / Copy Link & WhatsApp Card Modal -->
+  <div
+    id="shareModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="shareModalTitle"
+  >
+    <div class="relative w-full max-w-lg rounded-2xl bg-charcoal border border-zinc-700 p-6 space-y-5 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-widest text-[#d4a853] font-semibold">Client Share Card</p>
+          <h3 id="shareModalTitle" class="text-xl font-bold text-white">Share Redeye Photography</h3>
+        </div>
+        <button id="closeShareModal" type="button" class="w-9 h-9 rounded-full bg-surface hover:bg-zinc-800 text-zinc-300 border border-zinc-700 cursor-pointer">✕</button>
+      </div>
+
+      <!-- WhatsApp Share Card Preview -->
+      <div class="rounded-xl bg-obsidian border border-[#d4a853]/40 p-4 space-y-2">
+        <div class="flex items-center gap-2 text-xs font-semibold text-[#f3d48c]">
+          <span class="w-2.5 h-2.5 rounded-full bg-red-500"></span>
+          <span>REDEYE PHOTOGRAPHY • THARUSHA HISHAN</span>
+        </div>
+        <p id="shareCardPreview" class="text-xs text-zinc-300 whitespace-pre-line leading-relaxed"></p>
+      </div>
+
+      <div>
+        <label for="shareUrlInput" class="block text-xs text-zinc-400 mb-1.5">Portfolio Link (editable if hosted on a custom URL)</label>
+        <div class="flex gap-2">
+          <input id="shareUrlInput" type="url" class="flex-1 rounded-xl bg-obsidian border border-zinc-700 px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-[#d4a853]" />
+          <button id="modalCopyLinkBtn" type="button" class="px-4 py-2.5 rounded-xl bg-[#d4a853] hover:bg-[#e1b968] text-zinc-950 text-xs font-bold cursor-pointer">Copy</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <a id="modalWaShare" href="#" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 text-xs font-bold text-center transition">Send on WhatsApp ↗</a>
+        <a id="modalFbShare" href="#" target="_blank" rel="noopener noreferrer" class="py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-zinc-950 text-xs font-bold text-center transition">Share on Facebook ↗</a>
+      </div>
+      <p id="shareModalStatus" class="text-xs text-emerald-400 text-center hidden"></p>
+    </div>
+  </div>
+
+  <!-- Studio Manager Modal (localStorage Portfolio, Video Links & Packages) -->
+  <div
+    id="studioModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="studioModalTitle"
+  >
+    <div class="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl bg-charcoal border border-zinc-700 p-6 space-y-6 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-zinc-800 pb-4">
+        <div>
+          <p class="text-[11px] uppercase tracking-widest text-[#d4a853] font-semibold">Saved in Browser (localStorage)</p>
+          <h3 id="studioModalTitle" class="text-xl font-bold text-white">Edit Works, Video Links & Packages</h3>
+        </div>
+        <button id="closeStudioModal" type="button" class="w-9 h-9 rounded-full bg-surface hover:bg-zinc-800 text-zinc-300 border border-zinc-700 cursor-pointer">✕</button>
+      </div>
+
+      <!-- Studio Settings (WhatsApp Number & Hosted URL) -->
+      <div class="grid sm:grid-cols-2 gap-4 rounded-xl bg-surface border border-zinc-800 p-4">
+        <div>
+          <label for="studioWaInput" class="block text-xs text-zinc-300 mb-1">Studio WhatsApp (digits with country code)</label>
+          <input id="studioWaInput" type="text" placeholder="94723344343" class="w-full rounded-lg bg-obsidian border border-zinc-700 px-3 py-2 text-xs text-white" />
+        </div>
+        <div>
+          <label for="studioUrlInput" class="block text-xs text-zinc-300 mb-1">Public Share URL (optional)</label>
+          <input id="studioUrlInput" type="url" placeholder="https://redeyephotography.lk" class="w-full rounded-lg bg-obsidian border border-zinc-700 px-3 py-2 text-xs text-white" />
+        </div>
+      </div>
+
+      <!-- Add New Portfolio Work -->
+      <form id="addWorkForm" class="rounded-xl bg-surface border border-zinc-800 p-4 space-y-3">
+        <h4 class="text-sm font-bold text-[#f3d48c]">Add New Photo / Video Work</h4>
+        <div class="grid sm:grid-cols-3 gap-3">
+          <input id="workTitleEn" type="text" required placeholder="Title (e.g. Galle Wedding Reel)" class="rounded-lg bg-obsidian border border-zinc-700 px-3 py-2 text-xs text-white" />
+          <select id="workCategory" class="rounded-lg bg-obsidian border border-zinc-700 px-3 py-2 text-xs text-white">
+            <option value="weddings">Weddings & Events</option>
+            <option value="drone">Aerial Drone</option>
+            <option value="commercial">Commercial & Brand Videos</option>
+            <option value="milkyway">Portraits & Milky Way</option>
+          </select>
+          <input id="workGear" type="text" placeholder="Gear (e.g. Canon XA60 • 4K)" class="rounded-lg bg-obsidian border border-zinc-700 px-3 py-2 text-xs text-white" />
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <input id="workImg" type="url" required placeholder="Image URL (https://...)" class="rounded-lg bg-obsidian border border-zinc-700 px-3 py-2 text-xs text-white" />
+          <input id="workVideo" type="url" placeholder="YouTube / Drive / Reel Link (optional)" class="rounded-lg bg-obsidian border border-zinc-700 px-3 py-2 text-xs text-white" />
+        </div>
+        <input id="workDescEn" type="text" required placeholder="Short client description..." class="w-full rounded-lg bg-obsidian border border-zinc-700 px-3 py-2 text-xs text-white" />
+        <button type="submit" class="px-4 py-2 rounded-lg bg-[#d4a853] hover:bg-[#e1b968] text-zinc-950 text-xs font-bold cursor-pointer">+ Add to Portfolio</button>
+      </form>
+
+      <!-- Existing Works List -->
+      <div class="space-y-2">
+        <div class="flex items-center justify-between">
+          <h4 class="text-sm font-bold text-white">Current Portfolio Items</h4>
+          <button id="resetStudioBtn" type="button" class="text-xs text-red-400 hover:underline cursor-pointer">Reset Defaults</button>
+        </div>
+        <div id="studioWorksList" class="divide-y divide-zinc-800 rounded-xl border border-zinc-800 bg-obsidian max-h-52 overflow-y-auto"></div>
+      </div>
+
+      <!-- Package Editor -->
+      <div class="space-y-2">
+        <h4 class="text-sm font-bold text-white">Packages (editable titles & pricing notes)</h4>
+        <div id="studioPackagesList" class="grid sm:grid-cols-2 gap-3"></div>
+      </div>
+
+      <div class="flex justify-end gap-3 pt-2 border-t border-zinc-800">
+        <button id="saveStudioBtn" type="button" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-zinc-950 text-xs font-bold cursor-pointer">Save & Apply Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEYS = {
+      portfolio: 'redeye_portfolio_v1',
+      packages: 'redeye_packages_v1',
+      settings: 'redeye_settings_v1'
+    };
+
+    const DEFAULT_PORTFOLIO = [
+      {
+        id: 1,
+        category: 'weddings',
+        titleEn: 'Southern Heritage Wedding Film',
+        titleSi: 'දකුණු පළාත් මංගල සිනමාපටය',
+        descEn: 'Candid ceremony frames, traditional percussion audio, and editorial couple portraits.',
+        descSi: 'චාරිත්‍ර, සජීවී ශ්‍රව්‍ය සහ සුවිශේෂී මංගල ඡායාරූප එකතුව.',
+        gear: 'Canon XA60 + Nikon D5600',
+        img: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80',
+        videoUrl: ''
+      },
+      {
+        id: 2,
+        category: 'drone',
+        titleEn: 'Bentota Coastline Golden Hour',
+        titleSi: 'බෙන්තොට වෙරළ තීරය — රන් හෝරාව',
+        descEn: 'Sweeping aerial orbit capturing coastal surf, palm canopies, and resort architecture.',
+        descSi: 'වෙරළ තීරය සහ සංචාරක නිවාඩු නිකේතන ආවරණය කළ ගුවන් දර්ශන.',
+        gear: 'REDEYE Drone • 4K 60fps D-Log',
+        img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+        videoUrl: ''
+      },
+      {
+        id: 3,
+        category: 'commercial',
+        titleEn: 'Hospitality & Espresso Ad Film',
+        titleSi: 'වාණිජ සහ ආයතනික දැන්වීම් නිෂ්පාදනය',
+        descEn: 'Moody commercial lighting, slow-motion brand cut, and vertical reels for social ads.',
+        descSi: 'සමාජ මාධ්‍ය සහ වෙබ් දැන්වීම් සඳහා වාණිජ ආලෝකකරණය සහ වීඩියෝ.',
+        gear: 'Canon XA60 • 4K Commercial Cut',
+        img: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80',
+        videoUrl: ''
+      },
+      {
+        id: 4,
+        category: 'milkyway',
+        titleEn: 'Southern Sky Milky Way Core',
+        titleSi: 'දකුණු අහසේ ක්ෂීරපථය (Milky Way)',
+        descEn: 'Long-exposure astrophotography capturing the galactic core over Sri Lankan horizons.',
+        descSi: 'දිගු නිරාවරණ තාරකා ඡායාරූපකරණය — Milky Way.',
+        gear: 'Nikon D5600 • Wide Prime • Stack',
+        img: 'https://images.unsplash.com/photo-1464802686167-b939a6910659?auto=format&fit=crop&w=1200&q=80',
+        videoUrl: ''
+      },
+      {
+        id: 5,
+        category: 'drone',
+        titleEn: 'Galle Fort Ramparts Aerial',
+        titleSi: 'ගාල්ල කොටුව ගුවන් දර්ශනය',
+        descEn: 'Top-down architectural symmetry for destination tourism and Local Guide features.',
+        descSi: 'සංචාරක ප්‍රවර්ධන සහ Local Guide දර්ශන සඳහා ගුවන් ඡායාරූප.',
+        gear: 'REDEYE Drone • 48MP RAW',
+        img: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80',
+        videoUrl: ''
+      },
+      {
+        id: 6,
+        category: 'milkyway',
+        titleEn: 'Editorial Portrait & Night Study',
+        titleSi: 'ආලේඛ්‍ය සහ රාත්‍රී ඡායාරූපකරණය',
+        descEn: 'Controlled key light and clean tones for artists, founders, and performers.',
+        descSi: 'කලාකරුවන් සහ ව්‍යවසායකයින් සඳහා වෘත්තීය ආලේඛ්‍ය ඡායාරූප.',
+        gear: 'Nikon D5600 • 50mm f/1.8',
+        img: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80',
+        videoUrl: ''
+      }
+    ];
+
+    const DEFAULT_PACKAGES = [
+      {
+        id: 'pkg-weddings',
+        code: '01 / EVENTS',
+        title: 'Weddings & Events',
+        priceNote: 'Custom SL Packages',
+        desc: 'Full-day candid coverage, multi-cam highlights, ceremony audio, and color-graded galleries.',
+        bullets: ['Nikon D5600 + Canon XA60 coverage', 'Highlight reel & full gallery', 'Optional drone group reveal']
+      },
+      {
+        id: 'pkg-drone',
+        code: '02 / AERIAL',
+        title: 'Aerial Drone Cinematography',
+        priceNote: 'Coastal & Real Estate',
+        desc: 'Smooth coastal orbits, resort flythroughs, and establishing shots under REDEYE Droneography.',
+        bullets: ['Stabilized aerial 4K footage', 'High-res panorama stills', 'Weather & safety-checked flights']
+      },
+      {
+        id: 'pkg-commercial',
+        code: '03 / BRANDS',
+        title: 'Commercial & Brand Videos',
+        priceNote: 'Ads & Reels',
+        desc: 'High-impact ad films, resort promos, product photography, and vertical reels built for conversion.',
+        bullets: ['4K commercial edit & sound design', 'Studio / macro product stills', '16:9 & 9:16 social cuts']
+      },
+      {
+        id: 'pkg-milkyway',
+        code: '04 / NIGHT & PORTRAITS',
+        title: 'Portraits & Milky Way',
+        priceNote: 'Sessions & Astro',
+        desc: 'Editorial portraits, creative lookbooks, and guided Milky Way astrophotography sessions.',
+        bullets: ['Color-graded RAW portraits', 'Milky Way location planning', 'Print-ready exports']
+      }
+    ];
+
+    const DEFAULT_SETTINGS = {
+      whatsapp: '94723344343',
+      shareUrl: window.location.href.startsWith('http') ? window.location.href : 'https://redeyephotography.lk'
+    };
+
+    const I18N = {
+      en: {
+        nav_portfolio: 'Portfolio',
+        nav_services: 'Services',
+        nav_about: 'Gear & Cred',
+        nav_booking: 'Book a Shoot',
+        nav_cta: 'Book Shoot',
+        btn_share: 'Share',
+        btn_edit_studio: 'Edit Works',
+        btn_manage_pkg: 'Customize Packages',
+        hero_badge: 'Kalutara, Galle & Colombo • Sri Lanka • Tharusha Hishan',
+        hero_title_1: 'Capture Every Frame with',
+        hero_title_2: 'Redeye Precision.',
+        hero_subtitle: 'Photography, 4K commercial brand videos, REDEYE Droneography aerial cinematography, and Milky Way nightscapes crafted for clients across Sri Lanka.',
+        cta_portfolio: 'View Portfolio',
+        cta_book: 'Book a Shoot',
+        hero_share_cta: 'Share Card',
+        quick_share_lbl: 'Send to client:',
+        hero_card_caption: 'Cinema, Aerial & Commercial Production',
+        cred_loc_title: 'Kalutara, Galle & Colombo',
+        cred_loc_desc: 'Southern & Western Province shoots, coastal resorts, weddings, and on-location brand productions.',
+        cred_guide_title: 'Level 8 Local Guide • 2M+ Views',
+        cred_guide_desc: 'Proven visual reach across Google Maps, hospitality showcases, and local destination storytelling.',
+        cred_gear_title: 'Media Accreditation & Pro Rig',
+        cred_gear_desc: 'Canon XA60 camcorder, Nikon D5600 DSLR, stabilized gimbals, and aerial drone cinematography.',
+        port_kicker: 'Selected Works',
+        port_title: 'Portfolio & Visual Archive',
+        cat_all: 'All',
+        cat_weddings: 'Weddings & Events',
+        cat_drone: 'Aerial Drone',
+        cat_commercial: 'Commercial & Brand Videos',
+        cat_milkyway: 'Portraits & Milky Way',
+        srv_kicker: 'Services & Packages',
+        srv_title: 'Production Tailored to Your Story',
+        srv_desc: 'Flexible deliverables for couples, hospitality brands, event organizers, and digital creators across Sri Lanka.',
+        srv_cta: 'Select Package',
+        book_kicker: 'Bookings & Inquiries',
+        book_title: 'Client Booking Summary',
+        book_desc: 'Fill in the event details to build a clean WhatsApp booking summary ready to send directly to Redeye Photography or back to your client.',
+        whatsapp_cta: 'Send Summary on WhatsApp',
+        lbl_name: 'Client / Your Name',
+        lbl_phone: 'Phone / WhatsApp',
+        lbl_date: 'Event Date',
+        lbl_type: 'Package / Shoot Type',
+        lbl_loc: 'Location',
+        lbl_notes: 'Creative Brief / Notes',
+        btn_submit: 'Generate WhatsApp Booking Summary'
+      },
+      si: {
+        nav_portfolio: 'කෘති',
+        nav_services: 'සේවා',
+        nav_about: 'උපකරණ',
+        nav_booking: 'වෙන් කරන්න',
+        nav_cta: 'Book Shoot',
+        btn_share: 'Share',
+        btn_edit_studio: 'Edit Works',
+        btn_manage_pkg: 'පැකේජ සකසන්න',
+        hero_badge: 'කළුතර, ගාල්ල සහ කොළඹ • ශ්‍රී ලංකා • තරුෂ හිෂාන්',
+        hero_title_1: 'සෑම රාමුවක්ම සජීවීව',
+        hero_title_2: 'Redeye සමඟින්.',
+        hero_subtitle: 'ඡායාරූපකරණය, 4K වාණිජ වීඩියෝ, REDEYE Droneography ගුවන් දර්ශන සහ Milky Way ඡායාරූප.',
+        cta_portfolio: 'කෘති බලන්න',
+        cta_book: 'Shoot එකක් වෙන් කරන්න',
+        hero_share_cta: 'Share Card',
+        quick_share_lbl: 'Client ට යවන්න:',
+        hero_card_caption: 'සිනමා, ඩ්‍රෝන සහ වාණිජ නිෂ්පාදන',
+        cred_loc_title: 'කළුතර, ගාල්ල සහ කොළඹ',
+        cred_loc_desc: 'දකුණු සහ බස්නාහිර පළාත්වල මංගල උත්සව, හෝටල් සහ වෙළඳ දැන්වීම් රූගත කිරීම්.',
+        cred_guide_title: 'Level 8 Local Guide • Views මිලියන 2+',
+        cred_guide_desc: 'Google Maps සහ සංචාරක ප්‍රවර්ධන හරහා ඉහළ ප්‍රේක්ෂක ආකර්ෂණයක්.',
+        cred_gear_title: 'මාධ්‍ය අවසර සහ වෘත්තීය උපකරණ',
+        cred_gear_desc: 'Canon XA60, Nikon D5600, Gimbal සහ Drone සිනමාකරණය.',
+        port_kicker: 'තෝරාගත් නිර්මාණ',
+        port_title: 'Portfolio එකතුව',
+        cat_all: 'සියල්ල',
+        cat_weddings: 'මංගල සහ උත්සව',
+        cat_drone: 'ඩ්‍රෝන දර්ශන',
+        cat_commercial: 'වාණිජ සහ වීඩියෝ',
+        cat_milkyway: 'ආලේඛ්‍ය සහ Milky Way',
+        srv_kicker: 'සේවා සහ පැකේජ',
+        srv_title: 'ඔබේ අවශ්‍යතාවයට ගැලපෙන සේවා',
+        srv_desc: 'මංගල උත්සව, ව්‍යාපාර, සංචාරක ආයතන සහ නිර්මාණකරුවන් සඳහා විශේෂ පැකේජ.',
+        srv_cta: 'පැකේජය තෝරන්න',
+        book_kicker: 'වෙන් කිරීම්',
+        book_title: 'Client Booking Summary',
+        book_desc: 'දිනය, පැකේජය සහ ස්ථානය ඇතුළත් කර WhatsApp මගින් යැවිය හැකි Booking Summary එක සාදාගන්න.',
+        whatsapp_cta: 'WhatsApp හරහා යවන්න',
+        lbl_name: 'Client / ඔබේ නම',
+        lbl_phone: 'දුරකථන / WhatsApp',
+        lbl_date: 'දිනය',
+        lbl_type: 'පැකේජය / වර්ගය',
+        lbl_loc: 'ස්ථානය',
+        lbl_notes: 'විස්තර',
+        btn_submit: 'WhatsApp Summary සාදන්න'
+      }
+    };
+
+    function loadJSON(key, fallback) {
+      try {
+    function normalizeSriLankaWhatsApp(rawValue) {
+      const digits = String(rawValue || '').replace(/\D/g, '');
+      if (!digits) return '94723344343';
+      if (digits.startsWith('94') && digits.length === 11) return digits;
+      if (digits.startsWith('0') && digits.length === 10) return '94' + digits.slice(1);
+      if (digits.length === 9) return '94' + digits;
+      return digits;
+    }
+
+    function formatSriLankaWhatsAppDisplay(intlDigits) {
+      const normalized = normalizeSriLankaWhatsApp(intlDigits);
+      if (normalized.startsWith('94') && normalized.length === 11) {
+        const local = '0' + normalized.slice(2);
+        const intlFormatted = `+94 ${normalized.slice(2, 4)} ${normalized.slice(4, 7)} ${normalized.slice(7)}`;
+        return `${local} (${intlFormatted})`;
+      }
+      return `+${normalized}`;
+    }
+
+    function buildShareCardText() {
+      const url = studioSettings.shareUrl || window.location.href;
+      const cleanWa = normalizeSriLankaWhatsApp(studioSettings.whatsapp);
+      return [
+        'Redeye Photography — Tharusha Hishan (REDEYE Droneography)',
+        'Weddings • 4K Commercial Videos • Aerial Drone • Milky Way',
+        'Locations: Kalutara, Galle & Colombo, Sri Lanka',
+        'WhatsApp: ' + formatSriLankaWhatsAppDisplay(cleanWa),
+        'View Portfolio & Book: ' + url
+      ].join('\n');
+    }
+
+    function updateShareLinks() {
+      const url = encodeURIComponent(studioSettings.shareUrl || window.location.href);
+      const text = encodeURIComponent(buildShareCardText());
+      const waHref = `https://wa.me/?text=${text}`;
+      const fbHref = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
+
+      ['quickWaShare', 'modalWaShare'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.href = waHref;
+      });
+      ['quickFbShare', 'modalFbShare'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.href = fbHref;
+      });
+
+      const cleanWa = normalizeSriLankaWhatsApp(studioSettings.whatsapp);
+      const directWa = document.getElementById('directWhatsappLink');
+      if (directWa) {
+        directWa.href = `https://wa.me/${cleanWa}?text=${encodeURIComponent('Hello Redeye Photography, I would like to book a shoot.')}`;
+      }
+      const displayWa = document.getElementById('displayWaNumber');
+      if (displayWa) displayWa.textContent = formatSriLankaWhatsAppDisplay(cleanWa);
+
+      const sharePreview = document.getElementById('shareCardPreview');
+      if (sharePreview) sharePreview.textContent = buildShareCardText();
+
+      const shareInput = document.getElementById('shareUrlInput');
+      if (shareInput) shareInput.value = studioSettings.shareUrl || '';
+    }
+
+    function copyToClipboard(text, onDone) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (onDone) onDone();
+      } catch {
+        // Fallback no-op
+      }
+    }
+
+    function renderPortfolio() {
+      const grid = document.getElementById('portfolioGrid');
+      const items = currentFilter === 'all'
+        ? portfolioItems
+        : portfolioItems.filter(item => item.category === currentFilter);
+
+      grid.innerHTML = items.map(item => {
+        const title = currentLang === 'si' ? (item.titleSi || item.titleEn) : item.titleEn;
+        const desc = currentLang === 'si' ? (item.descSi || item.descEn) : item.descEn;
+        return `
+          <article
+            data-id="${item.id}"
+            class="portfolio-card group cursor-pointer rounded-2xl overflow-hidden bg-surface border border-zinc-800/90 hover:border-[#d4a853]/60 transition"
+          >
+            <div class="relative aspect-[4/3] overflow-hidden bg-zinc-900">
+              <img
+                src="${item.img}"
+                alt="${title}"
+                loading="lazy"
+                onerror="this.src='https://placehold.co/800x600/18181d/d4a853?text=Redeye+Photography'"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition"></div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-zinc-950/80 border border-zinc-700/80 text-[10px] uppercase tracking-wider text-[#f3d48c] font-semibold">
+                ${item.category}
+              </span>
+              ${item.videoUrl ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-red-600/90 text-[10px] uppercase tracking-wider text-white font-semibold">▶ Video</span>` : ''}
+            </div>
+            <div class="p-5">
+              <h3 class="font-bold text-white text-base group-hover:text-[#f3d48c] transition">${title}</h3>
+              <p class="text-xs text-zinc-400 mt-1 line-clamp-2">${desc}</p>
+              <p class="text-[11px] font-mono text-zinc-500 mt-3">${item.gear}</p>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.portfolio-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const id = Number(card.dataset.id);
+          const item = portfolioItems.find(p => p.id === id);
+          if (item) openLightbox(item);
+        });
+      });
+    }
+
+    function renderPackages() {
+      const grid = document.getElementById('packagesGrid');
+      const select = document.getElementById('shootType');
+      const prevVal = select.value;
+
+      grid.innerHTML = packageItems.map(pkg => `
+        <div class="rounded-2xl bg-surface border border-zinc-800 p-6 flex flex-col justify-between hover:border-[#d4a853]/50 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono text-[#d4a853]">${pkg.code}</span>
+              <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#d4a853]/15 text-[#f3d48c] font-medium">${pkg.priceNote}</span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-2">${pkg.title}</h3>
+            <p class="text-xs text-zinc-400 mt-2 leading-relaxed">${pkg.desc}</p>
+            <ul class="mt-4 space-y-2 text-xs text-zinc-300">
+              ${pkg.bullets.map(b => `<li>• ${b}</li>`).join('')}
+            </ul>
+          </div>
+          <a href="#booking" data-package="${pkg.title}" class="pkg-btn mt-6 block text-center py-2.5 rounded-xl bg-zinc-900 hover:bg-[#d4a853] hover:text-zinc-950 border border-zinc-700 text-xs font-semibold transition" data-i18n="srv_cta">
+            ${I18N[currentLang].srv_cta}
+          </a>
+        </div>
+      `).join('');
+
+      select.innerHTML = packageItems.map(pkg => `<option value="${pkg.title}">${pkg.title}</option>`).join('');
+      if (prevVal && packageItems.some(p => p.title === prevVal)) {
+        select.value = prevVal;
+      }
+
+      grid.querySelectorAll('.pkg-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (select && btn.dataset.package) select.value = btn.dataset.package;
+        });
+      });
+    }
+
+    function openLightbox(item) {
+      const modal = document.getElementById('lightboxModal');
+      document.getElementById('lightboxImg').src = item.img;
+      document.getElementById('lightboxImg').alt = item.titleEn;
+      document.getElementById('lightboxCat').textContent = item.category.toUpperCase();
+      document.getElementById('lightboxTitle').textContent = currentLang === 'si' ? (item.titleSi || item.titleEn) : item.titleEn;
+      document.getElementById('lightboxDesc').textContent = currentLang === 'si' ? (item.descSi || item.descEn) : item.descEn;
+      document.getElementById('lightboxGear').textContent = item.gear;
+      const videoBtn = document.getElementById('lightboxVideoLink');
+      if (item.videoUrl) {
+        videoBtn.href = item.videoUrl;
+        videoBtn.classList.remove('hidden');
+      } else {
+        videoBtn.classList.add('hidden');
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightboxModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openShareModal() {
+      updateShareLinks();
+      document.getElementById('shareModalStatus').classList.add('hidden');
+      const modal = document.getElementById('shareModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function renderStudioLists() {
+      document.getElementById('studioWaInput').value = normalizeSriLankaWhatsApp(studioSettings.whatsapp);
+      document.getElementById('studioUrlInput').value = studioSettings.shareUrl || '';
+
+      const worksList = document.getElementById('studioWorksList');
+      worksList.innerHTML = portfolioItems.map(item => `
+        <div class="flex items-center justify-between gap-3 px-3.5 py-2.5 text-xs">
+          <div class="min-w-0">
+            <p class="font-semibold text-white truncate">${item.titleEn}</p>
+            <p class="text-zinc-500 font-mono truncate">${item.category} • ${item.gear}</p>
+          </div>
+          <button type="button" data-del-id="${item.id}" class="del-work-btn px-2.5 py-1 rounded bg-red-500/15 text-red-300 hover:bg-red-500/30 cursor-pointer shrink-0">Remove</button>
+        </div>
+      `).join('');
+
+      worksList.querySelectorAll('.del-work-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = Number(btn.dataset.delId);
+          portfolioItems = portfolioItems.filter(p => p.id !== id);
+          renderStudioLists();
+        });
+      });
+
+      const pkgList = document.getElementById('studioPackagesList');
+      pkgList.innerHTML = packageItems.map((pkg, idx) => `
+        <div class="rounded-xl bg-surface border border-zinc-800 p-3 space-y-2">
+          <input data-pkg-idx="${idx}" data-field="title" type="text" value="${pkg.title}" class="pkg-edit w-full rounded bg-obsidian border border-zinc-700 px-2.5 py-1.5 text-xs text-white" />
+          <input data-pkg-idx="${idx}" data-field="priceNote" type="text" value="${pkg.priceNote}" class="pkg-edit w-full rounded bg-obsidian border border-zinc-700 px-2.5 py-1.5 text-xs text-[#f3d48c]" />
+        </div>
+      `).join('');
+    }
+
+    function openStudioModal() {
+      renderStudioLists();
+      const modal = document.getElementById('studioModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeStudioModal() {
+      const modal = document.getElementById('studioModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      const dict = I18N[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (dict[key]) el.textContent = dict[key];
+      });
+      renderPortfolio();
+      renderPackages();
+    }
+
+    // Category filters
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-[#d4a853]', 'text-zinc-950');
+          b.classList.add('bg-surface', 'text-zinc-300', 'border', 'border-zinc-800');
+        });
+        btn.classList.remove('bg-surface', 'text-zinc-300', 'border', 'border-zinc-800');
+        btn.classList.add('bg-[#d4a853]', 'text-zinc-950');
+        renderPortfolio();
+      });
+    });
+
+    // Share actions
+    ['openShareBtn', 'heroShareBtn'].forEach(id => {
+      document.getElementById(id).addEventListener('click', openShareModal);
+    });
+    document.getElementById('closeShareModal').addEventListener('click', () => {
+      const m = document.getElementById('shareModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    });
+    document.getElementById('quickCopyLink').addEventListener('click', () => {
+      copyToClipboard(studioSettings.shareUrl || window.location.href, () => {
+        const toast = document.getElementById('quickToast');
+        toast.textContent = 'Link copied!';
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 2200);
+      });
+    });
+    document.getElementById('modalCopyLinkBtn').addEventListener('click', () => {
+      const val = document.getElementById('shareUrlInput').value.trim() || window.location.href;
+      studioSettings.shareUrl = val;
+      saveJSON(STORAGE_KEYS.settings, studioSettings);
+      updateShareLinks();
+      copyToClipboard(val, () => {
+        const st = document.getElementById('shareModalStatus');
+        st.textContent = 'Copied to clipboard — ready to paste in WhatsApp or Facebook!';
+        st.classList.remove('hidden');
+      });
+    });
+
+    // Studio modal actions
+    ['openStudioBtn', 'quickStudioMobile', 'managePackagesBtn'].forEach(id => {
+      document.getElementById(id).addEventListener('click', openStudioModal);
+    });
+    document.getElementById('closeStudioModal').addEventListener('click', closeStudioModal);
+
+    document.getElementById('addWorkForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const titleEn = document.getElementById('workTitleEn').value.trim();
+      const category = document.getElementById('workCategory').value;
+      const gear = document.getElementById('workGear').value.trim() || 'Redeye Pro Rig';
+      const img = document.getElementById('workImg').value.trim();
+      const videoUrl = document.getElementById('workVideo').value.trim();
+      const descEn = document.getElementById('workDescEn').value.trim();
+
+      portfolioItems.unshift({
+        id: Date.now(),
+        category,
+        titleEn,
+        titleSi: titleEn,
+        descEn,
+        descSi: descEn,
+        gear,
+        img,
+        videoUrl
+      });
+      e.target.reset();
+      renderStudioLists();
+    });
+
+    document.getElementById('resetStudioBtn').addEventListener('click', () => {
+      portfolioItems = structuredClone(DEFAULT_PORTFOLIO);
+      packageItems = structuredClone(DEFAULT_PACKAGES);
+      studioSettings = structuredClone(DEFAULT_SETTINGS);
+      saveJSON(STORAGE_KEYS.portfolio, portfolioItems);
+      saveJSON(STORAGE_KEYS.packages, packageItems);
+      saveJSON(STORAGE_KEYS.settings, studioSettings);
+      renderStudioLists();
+      renderPortfolio();
+      renderPackages();
+      updateShareLinks();
+    });
+
+    document.getElementById('saveStudioBtn').addEventListener('click', () => {
+      studioSettings.whatsapp = normalizeSriLankaWhatsApp(document.getElementById('studioWaInput').value);
+      studioSettings.shareUrl = document.getElementById('studioUrlInput').value.trim() || studioSettings.shareUrl;
+
+      document.querySelectorAll('.pkg-edit').forEach(inp => {
+        const idx = Number(inp.dataset.pkgIdx);
+        const field = inp.dataset.field;
+        if (packageItems[idx] && field) packageItems[idx][field] = inp.value.trim() || packageItems[idx][field];
+      });
+
+      saveJSON(STORAGE_KEYS.portfolio, portfolioItems);
+      saveJSON(STORAGE_KEYS.packages, packageItems);
+      saveJSON(STORAGE_KEYS.settings, studioSettings);
+
+      renderPortfolio();
+      renderPackages();
+      updateShareLinks();
+      closeStudioModal();
+    });
+
+    // Lightbox & Escape
+    document.getElementById('closeLightbox').addEventListener('click', closeLightbox);
+    document.getElementById('lightboxModal').addEventListener('click', (e) => {
+      if (e.target.id === 'lightboxModal') closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeLightbox();
+        closeStudioModal();
+        const sm = document.getElementById('shareModal');
+        sm.classList.add('hidden');
+        sm.classList.remove('flex');
+      }
+    });
+
+    // Language toggle
+    document.getElementById('langToggle').addEventListener('click', () => {
+      applyLanguage(currentLang === 'en' ? 'si' : 'en');
+    });
+
+    // Booking Summary Generator
+    document.getElementById('bookingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      try {
+        const name = document.getElementById('clientName').value.trim();
+        const phone = document.getElementById('clientPhone').value.trim();
+        const date = document.getElementById('shootDate').value;
+        const type = document.getElementById('shootType').value;
+        const loc = document.getElementById('shootLocation').value.trim();
+        const notes = document.getElementById('shootNotes').value.trim();
+        const refCode = 'RE-' + Math.floor(100000 + Math.random() * 900000);
+
+        const summary = [
+          `*REDEYE PHOTOGRAPHY — BOOKING SUMMARY*`,
+          `Ref: ${refCode}`,
+          `Client: ${name}`,
+          `Contact: ${phone}`,
+          `Date: ${date}`,
+          `Location: ${loc}`,
+          `Package: ${type}`,
+          notes ? `Notes: ${notes}` : null
+        ].filter(Boolean).join('\n');
+
+        document.getElementById('bookingRefLabel').textContent = `REF ${refCode}`;
+        document.getElementById('summaryText').textContent = summary;
+        const cleanWa = normalizeSriLankaWhatsApp(studioSettings.whatsapp);
+        document.getElementById('sendSummaryWaBtn').href = `https://wa.me/${cleanWa}?text=${encodeURIComponent(summary)}`;
+        document.getElementById('summaryFeedback').classList.add('hidden');
+        document.getElementById('bookingSummaryBox').classList.remove('hidden');
+      } catch {
+        const fb = document.getElementById('summaryFeedback');
+        fb.textContent = 'Could not build summary. Please check your inputs.';
+        fb.classList.remove('hidden');
+      }
+    });
+
+    document.getElementById('copySummaryBtn').addEventListener('click', () => {
+      const txt = document.getElementById('summaryText').textContent;
+      copyToClipboard(txt, () => {
+        const fb = document.getElementById('summaryFeedback');
+        fb.textContent = 'Booking summary copied for WhatsApp!';
+        fb.classList.remove('hidden');
+      });
+    });
+
+    // Init
+    studioSettings.whatsapp = normalizeSriLankaWhatsApp(studioSettings.whatsapp);
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderPackages();
+    renderPortfolio();
+    updateShareLinks();
+  </script>
+</body>
+</html>
